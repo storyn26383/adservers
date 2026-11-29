@@ -2523,7 +2523,6 @@ e.axon.ai
 .a.suptube.com
 .a.sysclick.cc
 .a.teencfnm.com
-.a.thtadnet.com
 .a.umbrosadigital.com
 .a.vidone.net
 .a.yamcha.xyz
@@ -3935,7 +3934,6 @@ e.axon.ai
 .gu7socdn.txxx.com
 .js.jnkstff.com
 .na.wpush.net
-.jssdk.belygylykijife.com
 .jssdk.cysyjucymudity.com
 .jssdk.dezacibesodexi.com
 .jssdk.fogavokygysypa.com
@@ -10775,6 +10773,7 @@ kma.biz
 .yads.yahoo.co.jp
 .yads.yjtag.yahoo.co.jp
 .bance.jp
+.aads.ascii.jp
 .adsvr.tver.jp
 .ads.tver.jp
 .ads.nijiurachan.net
@@ -99998,3 +99997,4 @@ tru.am
 .gtm.bioprofile.com
 .gtm.biscoitoscaseiros.com
 .gtm.bispomarciomeira.com.br
+.gtm.bizfly.com.br
