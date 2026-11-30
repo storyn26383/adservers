@@ -1,6 +1,9 @@
 m.vpon.com
 abr.ge
 e.axon.ai
+.hosthentai.xyz
+.sivycafybemude.com
+.fabysuhilisegy.com
 .adfractal.com
 .tarqivo.com
 .fozekikikiminu.com
@@ -3848,6 +3851,7 @@ e.axon.ai
 .12454f109f.69b22afb80.com
 .1d7e60f18a.33cd95e164.com
 .33bbaf45e4.f9fd639740.com
+.41b5a9e1ab.02228640b9.com
 .5ae6f079d4.34b1c2d6f9.com
 .80d6a785a7.4f1e5419a2.com
 .c2a7e16670.3bc2a6115d.com
@@ -3943,7 +3947,6 @@ e.axon.ai
 .jssdk.jucibenadyxyso.com
 .jssdk.nitydasewuxugy.com
 .jssdk.pefimatupajany.com
-.jssdk.sivycafybemude.com
 .jssdk.sixapypyfynela.com
 .jssdk.tyzajufezakili.com
 .jssdk.wisurajobuliwo.com
@@ -7875,6 +7878,7 @@ e.axon.ai
 .static-rtb2.wearethepoint.com
 .static-rtb2.wecall-server.com
 .d162h6x3rxav67.cloudfront.net
+.dmads.dailymotion.com
 .fido.xhamster.com
 .x.appbrain.com
 .cdn.dezacibesodexi.com
@@ -45891,7 +45895,6 @@ tru.am
 .atgt.grafana.com
 .satgt.grafana.com
 .contoso-my.sharepoint.com
-.target.microsoft.com
 .csvt002.harrisbank.com
 .csvt003.harrismycfo.com
 .csvt005.heretakethewheel.com
@@ -99995,6 +99998,3 @@ tru.am
 .gtm.biolinker.tech
 .gtm.bioparatodos.com.br
 .gtm.bioprofile.com
-.gtm.biscoitoscaseiros.com
-.gtm.bispomarciomeira.com.br
-.gtm.bizfly.com.br
