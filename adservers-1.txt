@@ -1,6 +1,7 @@
 m.vpon.com
 abr.ge
 e.axon.ai
+.rsrgkzgjaoxwo.website
 .ember-static.xyz
 .velvetrill.xyz
 .fernthunder.com
@@ -5551,7 +5552,6 @@ e.axon.ai
 .cpm.felixads.com
 .cpm.frequency33media.com
 .cpm.geoadserver.com
-.cpm.globalsun.io
 .cpm.gwmexchange.com
 .cpm.infinety.hu
 .cpm.infinityexplorers.com
@@ -5928,7 +5928,6 @@ e.axon.ai
 .login.felixads.com
 .login.freevpnplanet.com
 .login.fw.tv
-.login.globalsun.io
 .login.go-rilla.mobi
 .login.goclickz.com
 .login.goodgamer.gg
@@ -6565,7 +6564,6 @@ e.axon.ai
 .static.frequency33media.com
 .static.fusionforcex.com
 .static.glcsrv.com
-.static.globalsun.io
 .static.goclickz.net
 .static.goodgamer.gg
 .static.gravityadnetwork.io
@@ -8102,6 +8100,7 @@ e.axon.ai
 .static-rtb2.tungtungcdwt.com
 .static-rtb2.yieldradius.io
 .d162h6x3rxav67.cloudfront.net
+.vmax-ads.fancode.com
 .z.miuka.ai
 .dmads.dailymotion.com
 .fido.xhamster.com
@@ -8688,6 +8687,7 @@ vkcdnservice.appspot.com
 .2cnjuh34jbman.com
 .itadapi.ithome.com.tw
 .zjgfq.com
+.ssp.qq.com
 .s3-nl-01.mangabuddy.in
 .wap.qqbiquge.net
 .fc.3dmgame.com
@@ -11831,6 +11831,8 @@ o0e.ru
 .adv.r7.com
 .tagman.britishairways.com
 .incoming.telemetry.mozilla.org
+.datahighway-web.fancode.com
+.observability.x5.ru
 .pixel-pinger.aistrm.net
 .telemetry.*.oraclecloud.com
 .events.*.oci.oraclecloud.com
@@ -18026,6 +18028,7 @@ dlsdk.appsflyer.com
 .int.vaicore.xyz
 .int.vlancaa.fun
 .tok.vaicore.xyz
+.model-api.learnings.ai
 .appmetrica.sovcombank.ru
 .pp3-sdkdata-v2.profilepassport.jp
 .lw-c-log.lastwarapp.net
@@ -99995,6 +99998,3 @@ tru.am
 .edu.bodyandbrowseducation.com
 .edu.noemiajuda.com.br
 .edu.notchupacademy.com
-.eduardo.eduardofurtadog.com.br
-.educacao-data.faculdademaratlantico.com.br
-.educacional.doutorjoaopedro.com.br
