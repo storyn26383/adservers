@@ -3759,7 +3759,6 @@ e.axon.ai
 .ajs.statelinear.com
 .b0665d54d9.30e7ff2c41.com
 .ba4f24e107.edd41b7f68.com
-.c3c3859975.1c0fbd6768.com
 .d324acf357.c6f63c450a.com
 .d4a46e4655.700f312054.com
 .dff4adcb3a.65a16dd098.com
@@ -8168,6 +8167,7 @@ e.axon.ai
 .static-rtb2.yieldradius.io
 .static-rtb2.yumunmedia.com
 .d162h6x3rxav67.cloudfront.net
+.intel.thehub.ca
 .vmax-ads.fancode.com
 .z.miuka.ai
 .dmads.dailymotion.com
@@ -10423,6 +10423,7 @@ kma.biz
 .twiago.com
 .bauernative.com
 .adshot.de
+.da.flvcdn.net
 .promo-sp.com
 .fod-cm-ad-v.webcdn.stream.ne.jp
 .fujckovr.in
@@ -10876,11 +10877,11 @@ kma.biz
 .deapi.sooplive.com
 .startup.mobile.yandex.net
 .startup-mobile.ap.yandex-net.ru
+.otidapi.com
 .advertising.amazon.dev
 .asttoxa.ru
 .inapps.af-sdk.com
 .cdn-settings.af-sdk.com
-.da.flvcdn.net
 .rtb.nefta.app
 .ads-proxy-aka.prod.bo.canal.canalplustech.pro
 .acdn.newshuntads.com
@@ -14966,6 +14967,7 @@ o0e.ru
 .tracker-beam.aktuality.sk
 .collector.fullxh.com
 .collector.xhamster.com
+.clumsy.xhamster.com
 .ss.samolet.ru
 .agent-server.sc-api.seaart.ai
 .reqstat.api.mega.co.nz
@@ -18099,6 +18101,7 @@ dlsdk.appsflyer.com
 .int.vaicore.xyz
 .int.vlancaa.fun
 .tok.vaicore.xyz
+.classify-app-in.allawnos.com
 .logging.zozo.com
 .model-api.learnings.ai
 .appmetrica.sovcombank.ru
@@ -18680,6 +18683,7 @@ dlsdk.appsflyer.com
 .accscdn.m.taobao.com
 .apsrgeo.amap.com
 .esa-reg-eup.myoppo.com
+.obus-conf-in.heytapmobile.com
 .obus-in.dc.heytapmobile.com
 .adx-in.ads.heytapmobile.com
 .dragate-in-dc.heytapmobile.com
@@ -99994,7 +99998,3 @@ tru.am
 .delavic.delavictoriachocolates.com
 .delta.spedition.de
 .demark.dutraplasticos.com.br
-.demo.stapedemo.com
-.demoldix-ss.checkoutera.com
-.demon.lojauniformes.com.br
-.dental.nightanddayemergencydentist-acton.co.uk
