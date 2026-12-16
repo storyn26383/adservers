@@ -3770,7 +3770,6 @@ e.axon.ai
 .5083da2b5a.38a6848c49.com
 .576e5a1d1a.08082c0ad5.com
 .577a3cfb8b.f014b13156.com
-.5944a79615.62f439dde7.com
 .617529c296.5e14ab617d.com
 .6d87c519e1.84067f6a2e.com
 .6fb7f2651f.ac359edaf2.com
@@ -5742,7 +5741,6 @@ e.axon.ai
 .filter-eu.dollopsdigital.com
 .filter-eu.domitize.com
 .filter-eu.edgexml.com
-.filter-eu.epikads.com
 .filter-eu.expialidosius.com
 .filter-eu.felixads.com
 .filter-eu.frequency33media.com
@@ -5862,7 +5860,6 @@ e.axon.ai
 .filter.domitize.com
 .filter.eclk.club
 .filter.edgexml.com
-.filter.epikads.com
 .filter.expialidosius.com
 .filter.felixads.com
 .filter.frequency33media.com
@@ -6025,7 +6022,6 @@ e.axon.ai
 .login.dollopsdigital.com
 .login.domitize.com
 .login.edgexml.com
-.login.epikads.com
 .login.expialidosius.com
 .login.exploradsteam.com
 .login.exploradstech.com
@@ -6142,7 +6138,6 @@ e.axon.ai
 .rtb-apac-v4.chocolateplatform.com
 .rtb-apac-v4.cortexbid.com
 .rtb-apac-v4.cpmme.com
-.rtb-apac-v4.epikads.com
 .rtb-apac-v4.freevpnplanet.com
 .rtb-apac-v4.frequency33media.com
 .rtb-apac-v4.hueadsortb.com
@@ -6214,7 +6209,6 @@ e.axon.ai
 .rtb-eu-v4.chocolateplatform.com
 .rtb-eu-v4.cortexbid.com
 .rtb-eu-v4.cpmme.com
-.rtb-eu-v4.epikads.com
 .rtb-eu-v4.freevpnplanet.com
 .rtb-eu-v4.frequency33media.com
 .rtb-eu-v4.hueadsortb.com
@@ -6275,7 +6269,6 @@ e.axon.ai
 .rtb-eu.cpmme.com
 .rtb-eu.crowdegic.com
 .rtb-eu.domrtbresp.com
-.rtb-eu.epikads.com
 .rtb-eu.felixads.com
 .rtb-eu.freevpnplanet.com
 .rtb-eu.frequency33media.com
@@ -6339,7 +6332,6 @@ e.axon.ai
 .rtb-useast-v4.cpmme.com
 .rtb-useast-v4.cranberryads.com
 .rtb-useast-v4.datadrives.ai
-.rtb-useast-v4.epikads.com
 .rtb-useast-v4.freevpnplanet.com
 .rtb-useast-v4.frequency33media.com
 .rtb-useast-v4.greedygame.com
@@ -6408,7 +6400,6 @@ e.axon.ai
 .rtb-useast.crowdegic.com
 .rtb-useast.degpeg.com
 .rtb-useast.domrtbresp.com
-.rtb-useast.epikads.com
 .rtb-useast.felixads.com
 .rtb-useast.freevpnplanet.com
 .rtb-useast.frequency33media.com
@@ -6465,7 +6456,6 @@ e.axon.ai
 .rtb-uswest-v4.blutonic.net
 .rtb-uswest-v4.chocolateplatform.com
 .rtb-uswest-v4.cortexbid.com
-.rtb-uswest-v4.epikads.com
 .rtb-uswest-v4.freevpnplanet.com
 .rtb-uswest-v4.frequency33media.com
 .rtb-uswest-v4.hueadsortb.com
@@ -6647,7 +6637,6 @@ e.axon.ai
 .static.dynatondata.com
 .static.ekn.solutions
 .static.epeex.com
-.static.epikads.com
 .static.ertisaridiculouta.org
 .static.expialidosius.com
 .static.eyandfarto.org
@@ -7144,7 +7133,6 @@ e.axon.ai
 .xml-eu-v4.eagle-a024.online
 .xml-eu-v4.edgexml.com
 .xml-eu-v4.edit-blaster.online
-.xml-eu-v4.epikads.com
 .xml-eu-v4.extractmalls.online
 .xml-eu-v4.fallcoin-deck.info
 .xml-eu-v4.fallice-desk.info
@@ -7363,7 +7351,6 @@ e.axon.ai
 .xml-eu.dropmoonrock.online
 .xml-eu.edgexml.com
 .xml-eu.edit-review.online
-.xml-eu.epikads.com
 .xml-eu.exdiroplect.com
 .xml-eu.fallcoin-deck.info
 .xml-eu.fallice-desk.info
@@ -7584,7 +7571,6 @@ e.axon.ai
 .xml-v4.edgexml.com
 .xml-v4.edit-blaster.online
 .xml-v4.edit-review.online
-.xml-v4.epikads.com
 .xml-v4.exdirectopl.com
 .xml-v4.extractmalls.online
 .xml-v4.fallcoin-deck.info
@@ -7885,7 +7871,6 @@ e.axon.ai
 .xml.eflewrounda.com
 .xml.efullofeedshe.org
 .xml.epeex.com
-.xml.epikads.com
 .xml.ertisaridiculouta.org
 .xml.exdirectopl.com
 .xml.exdiroplect.com
@@ -11954,6 +11939,7 @@ o0e.ru
 .adv.r7.com
 .tagman.britishairways.com
 .incoming.telemetry.mozilla.org
+.nelo2-col.navercorp.com
 .analytics.morphe-patches.software
 .stats.slashed.cloud
 .sbs-log.cloud.sbs.co.kr
@@ -99998,3 +99984,17 @@ tru.am
 .api.relationship.poroand.com
 .api.renanvieira.com.br
 .api.renatatonaco.com.br
+.api.rennancaminhotto.com.br
+.api.reper.com.br
+.api.resibag.com.br
+.api.rhuancavalcante.com
+.api.ricapro.com.br
+.api.ricardomaca.com
+.api.ritzbsm.com.br
+.api.rivaniss.com
+.api.rlm.marcosbritoo.com
+.api.rntokyo.com
+.api.rosaintense.digital
+.api.rosascalcados.com.br
+.api.rosenblumlawlv.com
+.api.rossolultrassonografia.com.br
