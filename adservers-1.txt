@@ -1,6 +1,7 @@
 m.vpon.com
 abr.ge
 e.axon.ai
+.grandiose-object.com
 .lvscpsmrt.com
 .bubblyrabbit.pro
 .velvetloom.net
@@ -10459,6 +10460,7 @@ kma.biz
 .twiago.com
 .bauernative.com
 .adshot.de
+.stralia.link
 .lnkx.one
 .da.flvcdn.net
 .promo-sp.com
@@ -11939,6 +11941,8 @@ o0e.ru
 .adv.r7.com
 .tagman.britishairways.com
 .incoming.telemetry.mozilla.org
+.realtime-signalr.roblox.com
+.analytics.funsites.app
 .nelo2-col.navercorp.com
 .analytics.morphe-patches.software
 .stats.slashed.cloud
@@ -21745,6 +21749,9 @@ dlsdk.appsflyer.com
 .int.vaicore.xyz
 .int.vlancaa.fun
 .tok.vaicore.xyz
+.log.elementagames.com
+.dp-collect.elementagames.com
+.evt.red-conversion.com
 .classify-app-in.allawnos.com
 .logging.zozo.com
 .model-api.learnings.ai
@@ -22779,6 +22786,7 @@ dlsdk.appsflyer.com
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.agilesrv.com
 .service.wemass.com
 .adultbox.hu
 .ai-dog-coloring-pages.com
@@ -99990,11 +99998,3 @@ tru.am
 .api.rhuancavalcante.com
 .api.ricapro.com.br
 .api.ricardomaca.com
-.api.ritzbsm.com.br
-.api.rivaniss.com
-.api.rlm.marcosbritoo.com
-.api.rntokyo.com
-.api.rosaintense.digital
-.api.rosascalcados.com.br
-.api.rosenblumlawlv.com
-.api.rossolultrassonografia.com.br
