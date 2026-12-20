@@ -4097,7 +4097,6 @@ e.axon.ai
 .jssdk.tyzajufezakili.com
 .jssdk.vesexihutunujo.com
 .jssdk.vowajafonijove.com
-.jssdk.wisurajobuliwo.com
 .jssdk.woheticycehyho.com
 .jssdk.zuzegolatehowo.com
 .media.accdn.dev
@@ -22817,6 +22816,7 @@ dlsdk.appsflyer.com
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.centinelanalytica.com
 .tryvisitor.com
 .rtbtrackie.com
 .agilesrv.com
