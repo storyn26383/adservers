@@ -1,6 +1,7 @@
 m.vpon.com
 abr.ge
 e.axon.ai
+.grahuzvawo.de
 .gajukogyxywahu.com
 .acquaintjokinglyscoring.com
 .zripuzonhtuh.de
@@ -8217,6 +8218,7 @@ e.axon.ai
 .static.yrelationsan.org
 .xmlstatic.pubsfusion.com
 .d162h6x3rxav67.cloudfront.net
+.rsc-ads.vidaahub.com
 .track.usa-memoryhealth.com
 .intel.thehub.ca
 .vmax-ads.fancode.com
@@ -11841,6 +11843,7 @@ o0e.ru
 .ts2.hockey-talks.com
 .ukrsvit.ukrmir.info
 .vozer.voffka.com
+.fond-appointment.com
 .latgw.fun
 .antiadblockguard.com
 .otzads.net
@@ -11971,6 +11974,11 @@ o0e.ru
 .adv.r7.com
 .tagman.britishairways.com
 .incoming.telemetry.mozilla.org
+.matomo.5element.by
+.px.srvcs.tumblr.com
+.ter-jrnl-na.vidaahub.com
+.tracking-vss.vidaahub.com
+.sqm.telemetry.microsoft.com
 .tivan.video.yahoo.com
 .realtime-signalr.roblox.com
 .analytics.funsites.app
@@ -22821,9 +22829,9 @@ dlsdk.appsflyer.com
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.tracker-ec-force.com
 .g4blin.ru
 .rmetrics.ru
-.centinelanalytica.com
 .tryvisitor.com
 .rtbtrackie.com
 .agilesrv.com
@@ -99990,11 +99998,3 @@ tru.am
 .api.popbox.com.br
 .api.portalestudio92.com.br
 .api.portalmalkuth.com.br
-.api.portalsantista.com.br
-.api.portefacil.com.br
-.api.portercontabilidade.com.br
-.api.portuguesconyara.com
-.api.posfaveniead.com.br
-.api.praticaensino.com.br
-.api.prayerprosperity.site
-.api.preventsaude.net
