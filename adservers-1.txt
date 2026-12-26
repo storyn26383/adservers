@@ -2848,7 +2848,6 @@ e.axon.ai
 .data.bangtubevideos.com
 .data.streamtape.com
 .ddos.tabooland.site
-.dead.azigihome.casa
 .delivery.rule34.dev
 .dev.runtimeflow.net
 .dilute08062025.shop
@@ -22864,6 +22863,7 @@ dlsdk.appsflyer.com
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.npmcache.com
 .tracker-ec-force.com
 .g4blin.ru
 .rmetrics.ru
