@@ -1,6 +1,7 @@
 m.vpon.com
 abr.ge
 e.axon.ai
+.xjfdxjt.click
 .bingebang.domains
 .static.scptp10.com
 .t.vlmai-5.com
@@ -1655,7 +1656,6 @@ e.axon.ai
 .hx4em4wp64q4j.ikrug82kfwpow5ywbmffo.cyou
 .hy.6wvbolpy598ilbnoj1ocgxwqq6k178jj.cyou
 .hzckfr472tn.bk4q9cfvzummpuqk1x7q9yn.cyou
-.i.53uyovotlhyqmlz9.cfd
 .i.qqgvlmik5xr9jtbior1m6h743l8ur5clpvvejqv.cyou
 .i.tj8xob2lk1tr3m.cyou
 .i.u8t658y96tq8kc.cyou
@@ -1804,7 +1804,6 @@ e.axon.ai
 .lh7c62fwo9iz5.eupckier68bqjgzo1nbeqku.cyou
 .lilm6qkwziy7lx6.cefbtb478qoz9hzblp3oh.cyou
 .lkko777gp9yqlpk5m.839lyn2x4b4wk9h4lunh.cyou
-.lkp8m.4uh3rrzbof9wzmhp2vm3wjyv43oqtqxp.cfd
 .lkul3e65jn4j.41tfhpv43yc97vcnwmb4t9qgy.cyou
 .ll1fl3fygr1y7rblgb2.82luxu4ocgiixbq1lu.cyou
 .lmcqprooe5l7eqp8.rohc1un21kppvkynk5fkn.cyou
@@ -1822,7 +1821,6 @@ e.axon.ai
 .m.6bnbt9kx42z2lrtz792qj8c.cyou
 .m.cwi71qq321fi5z2b.cyou
 .m.gep843hy9675xtbkv.cyou
-.m.nc313wwmv2z816r5h2.cfd
 .m.uptcjpgwlom9kqeu6rxt.cyou
 .m.w44tkow8f4oxcwyoxlqf.cyou
 .m15lfn2.yoezt24g81751tn.cyou
@@ -1833,7 +1831,6 @@ e.axon.ai
 .m8.iu65v9f18fgifekcv1p3gg.cyou
 .m85w.1rkk7yfchz1te8xo671k.cyou
 .m9ch5.oopl4cigu9m95goihb2.cyou
-.mf.qoleoyewg6ptp3v.cfd
 .mf.uk38mhbj7hlehg2.cyou
 .mgu6.3urey4vuq7fnpp.cyou
 .miy.n34czxxoxkf9frl.cyou
@@ -1966,7 +1963,6 @@ e.axon.ai
 .q.zil2g6u3191ot22861nh5hp5715.cyou
 .q2hno7n37y4.kh6nxzf3ozmebjy2nq.cyou
 .q31cwh.5l7kmfxje2933jb8pi1x1cz.cyou
-.q359zeglcpjih2i.77l81wtfpj2wuj.cfd
 .q3b8j7.uthqnrwntwqxg8h8h1wgx5b.cyou
 .q47u5jeg.x5qjv9hxu7eugfueezpfk.cyou
 .q4fk1v6pm5mzbpk.3gjktxpz1wnyen.cyou
@@ -3938,7 +3934,6 @@ e.axon.ai
 .d4a46e4655.700f312054.com
 .dff4adcb3a.65a16dd098.com
 .e0dc0c0e85.e8853962d1.com
-.ec0bcbbb77.f908e9726e.com
 .f2733405ec.b29b70e3ca.com
 .ijs.allnestinfinite.com
 .ijs.bowintelligence.com
@@ -11105,6 +11100,11 @@ kma.biz
 .deapi.sooplive.com
 .startup.mobile.yandex.net
 .startup-mobile.ap.yandex-net.ru
+.rtbai.com
+.taxssp.com
+.adx.frumdle.com
+.ssp.taxsdk.com
+.ssp.taxsdkgo.com
 .acobt.tech
 .adeeply.ru
 .cizaa.tech
@@ -12160,6 +12160,13 @@ o0e.ru
 .adv.r7.com
 .tagman.britishairways.com
 .incoming.telemetry.mozilla.org
+.trk2.peatix.com
+.gif.mb.softbank.jp
+.kuronekoyamato.webcas.net
+.ml7.baitoru.com
+.auth.rainbet.com
+.auth.rbg.gg
+.metrics.rbg.gg
 .realcontent.fprime.at
 .evt.uchi.ru
 .m-tag.tver.jp
@@ -21989,6 +21996,7 @@ dlsdk.appsflyer.com
 .int.vaicore.xyz
 .int.vlancaa.fun
 .tok.vaicore.xyz
+.tra-*.free-reels.com
 .hermes-api.learnings.ai
 .log.elementagames.com
 .evt.red-conversion.com
@@ -22347,7 +22355,6 @@ dlsdk.appsflyer.com
 .discovery-ios-*.ertelecom.ru
 .mob2.mymusic2025.com
 .mosspf.net
-.event-us.ssp.taxssp.com
 .event.meloshort.com
 .hb-af-us-central1.outfit7.com
 .at-af.outfit7.com
@@ -23024,6 +23031,9 @@ dlsdk.appsflyer.com
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.analytics2.truyen-hentai.com
+.track.bidgx.com
+.srv.bidgx.com
 .px.brandsystem.group
 .npmcache.com
 .tracker-ec-force.com
@@ -99988,13 +99998,3 @@ tru.am
 .analytics.pasquato.com
 .analytics.patriot-defender.com
 .analytics.paulsmith.com
-.analytics.performanse.com
-.analytics.perfumestime.sa
-.analytics.personalgym-refine.com
-.analytics.petracarestore.com
-.analytics.phonesdirect.com
-.analytics.phonezonestore.com
-.analytics.pictureperfectkitchendesigns.com
-.analytics.pilaragueci.com
-.analytics.plasticsurgery.org
-.analytics.plasticsurgerythemeeting.com
