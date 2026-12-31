@@ -1,6 +1,7 @@
 m.vpon.com
 abr.ge
 e.axon.ai
+.lapax56.online
 .xjfdxjt.click
 .geniee.jp
 .bingebang.domains
@@ -3904,7 +3905,6 @@ e.axon.ai
 .576e5a1d1a.08082c0ad5.com
 .577a3cfb8b.f014b13156.com
 .617529c296.5e14ab617d.com
-.6b2e6fbd65.10e7c46519.com
 .6d87c519e1.84067f6a2e.com
 .6fb7f2651f.ac359edaf2.com
 .71466a5633.5cd9ca94fb.com
@@ -8797,6 +8797,9 @@ vkcdnservice.appspot.com
 .ads2native.com
 .hdvmyo.com
 .adsy.mail.bg
+.qtcqacxq.cc
+.zgqqdllqu.cc
+.smartrecoedge.com
 .qobbt.top
 .ghjyujgygjk.live
 .zbhuafx.com
@@ -12164,6 +12167,13 @@ o0e.ru
 .auth.rainbet.com
 .auth.rbg.gg
 .metrics.rbg.gg
+.matt.mercadolibre.com.mx
+.melidata.mercadolibre.com
+.melidata.mercadopago.com
+.melidata.mercadopago.com.mx
+.melidata.mercadoshops.com.mx
+.melidata.metroscubicos.com.mx
+.mssevents.mercadolibre.com.mx
 .realcontent.fprime.at
 .evt.uchi.ru
 .m-tag.tver.jp
@@ -23028,6 +23038,7 @@ dlsdk.appsflyer.com
 .ib.snssdk.com
 .xlog.snssdk.com
 .log.snssdk.com
+.dm.slim02.jp
 .analytics2.truyen-hentai.com
 .track.bidgx.com
 .srv.bidgx.com
@@ -23636,7 +23647,7 @@ dlsdk.appsflyer.com
 .profile-api.amplitude.com
 .analytics.muses.org
 .smb-ecommerce-upsell.rokt.com
-.trueprofit.io
+.svc.trueprofit.io
 .reco.target2sell.com
 .t.tnafpt.com
 .getmetrical.com
@@ -25734,7 +25745,6 @@ tru.am
 .forkcdn.com
 .formalyzer.com
 .formisimo.com
-.forter.com
 .foundry42.com
 .fpctraffic2.com
 .fprnt.com
@@ -99988,13 +99998,3 @@ tru.am
 .analytics.ohmycharmz.com
 .analytics.ombraline.it
 .analytics.ompgroup.com
-.analytics.oumahorse.com
-.analytics.oxygenconcentratordepot.co
-.analytics.palatesensations.com
-.analytics.palazzinacreativa.it
-.analytics.pasquato.com
-.analytics.patriot-defender.com
-.analytics.paulsmith.com
-.analytics.performanse.com
-.analytics.perfumestime.sa
-.analytics.personalgym-refine.com
