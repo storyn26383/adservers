@@ -12160,6 +12160,7 @@ o0e.ru
 .adv.r7.com
 .tagman.britishairways.com
 .incoming.telemetry.mozilla.org
+.s-cdn.anthropic.com
 .trk2.peatix.com
 .gif.mb.softbank.jp
 .kuronekoyamato.webcas.net
@@ -99997,4 +99998,3 @@ tru.am
 .analytics.oceannews.com
 .analytics.ohmycharmz.com
 .analytics.ombraline.it
-.analytics.ompgroup.com
